@@ -18,6 +18,7 @@ Imagine your business has a security system with cameras, motion detectors, and 
   #### The Problem It Solves
 
   Every day, bad actors try to break into computer networks:
+  - Breach and infiltrate with Artex
   - Hackers trying to steal data
   - Malware attempting to infect systems
   - Botnets trying to use your devices for attacks
