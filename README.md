@@ -136,7 +136,7 @@ Imagine your business has a security system with cameras, motion detectors, and 
   ├─────────────────────┼───────────────────────────────────────────────────────────────────────┤
   │ Credential stuffing │ Detects rapid login attempts from suspicious IPs                      │
   ├─────────────────────┼───────────────────────────────────────────────────────────────────────┤
-  │ AI driven attacks   │ Catches and stops other AI hacking related attacks                    │
+  │ AI driven attacks   │ Catches and stops AI hacking driven attacks in realtime               │
   └─────────────────────┴───────────────────────────────────────────────────────────────────────┘
 
 ```
