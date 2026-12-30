@@ -135,7 +135,10 @@ Imagine your business has a security system with cameras, motion detectors, and 
   │ Botnet infection    │ Stops infected device from contacting attacker's server               │
   ├─────────────────────┼───────────────────────────────────────────────────────────────────────┤
   │ Credential stuffing │ Detects rapid login attempts from suspicious IPs                      │
+  ├─────────────────────┼───────────────────────────────────────────────────────────────────────┤
+  │ AI driven attacks   │ Catches and stops other AI hacking related attacks                    │
   └─────────────────────┴───────────────────────────────────────────────────────────────────────┘
+
 ```
 ---
 
